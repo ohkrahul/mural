@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" class="is-loading">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Thums Up · Mural Idea</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 13'%3E%3Cpath fill='%23D9141E' d='M6 0 0 7.5h4.2L3 13l7-8.1H5.6z'/%3E%3C/svg%3E" />
+  <!-- Until the stylesheet arrives: a dark screen, never raw HTML. -->
+  <style>html{background:#050A24} body{visibility:hidden}</style>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="flash" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <a class="logo" href="#prebuzz" aria-label="Thums Up Thunder Land, back to the start"><img src="/img/thums-up-logo.webp" alt="" /><span>Thunder Land</span></a>
+    <nav class="nav" id="chapters" aria-label="Chapters"></nav>
+    <p class="chapter-label label" aria-live="polite"></p>
+    <div class="hdr-tools">
+      <img class="tsbi" src="/img/tsbi-logo.webp" alt="TSBI, the small big idea" />
+      <button class="sound-btn" type="button" aria-pressed="true" aria-label="Sound on"><i></i><i></i><i></i></button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="chapters">Menu</button>
+    </div>
+    <span class="progress" aria-hidden="true"></span>
+  </header>
+
+  <main>
+    <!-- 0 · SOCIAL PRE-BUZZ (deck 8, 9, 12) -->
+    <section id="prebuzz" class="slide prebuzz" data-strike data-label="Social pre-buzz" data-chapter="Social pre-buzz">
+      <div class="slide-head">
+        <p class="label" data-reveal>Social pre-buzz</p>
+        <h2 data-reveal>Iconic ads, painted across the&nbsp;city.</h2>
+        <p class="lede" data-reveal>We have shortlisted two graffiti artist profiles to bring the idea to life, recreating iconic Thums Up ads from the past 50 years featuring celebrities holding a Thums Up can or bottle. Five days prior to the launch event, artists will begin creating the artwork elements, building curiosity through daily progress reveals. The complete artwork will be unveiled after the launch event, creating a larger social media moment. The initiative will drive on-ground visibility and social buzz, followed by a social PR push to amplify the campaign.</p>
+        <div class="artists">
+          <figure data-reveal><img src="/img/artist-daku.webp" alt="Graffiti artist Daku" /><figcaption><b>Daku</b>@daku156</figcaption></figure>
+          <figure data-reveal><img src="/img/artist-mooz.webp" alt="Graffiti artist Mooz" /><figcaption><b>Mooz</b>@mooz.one</figcaption></figure>
+        </div>
+      </div>
+      <div class="reels">
+        <figure data-reveal><video src="/video/reel-building.mp4" poster="/video/reel-building.webp" muted loop playsinline preload="none"></video><figcaption><b>Reference</b> Mooz · executed in 4 days · Sion East Highway</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 1 · THE STORM BUILDS (deck 10) -->
+    <section id="buildup" class="slide buildup media" data-label="The storm builds" data-chapter="Social pre-buzz">
+      <div class="slide-head">
+        <p class="label" data-reveal>Social pre-buzz · the build-up</p>
+        <p class="lede" data-reveal>The total number of days to make the murals / artwork may vary depending on the final design. The pre-buzz duration will also change accordingly.</p>
+      </div>
+      <figure class="zoomable" data-reveal><div class="frame"><img src="/img/storm-builds.webp" alt="The storm builds, a five-day artist-led build-up by Daku and Mooz. Day 1, the idea drops. Day 2, the canvas preps. Day 3, the mural begins. Day 4, a familiar icon. Day 5, the final strokes. Launch day, the storm hits: the new ad film launches. Day after launch, the full mural is revealed." /></div></figure>
+    </section>
+
+    <!-- 2 · THE MURALS (deck 11) -->
+    <section id="murals" class="slide murals media" data-label="The murals" data-chapter="Social pre-buzz">
+      <figure class="zoomable mural" data-reveal><div class="frame"><img src="/img/mural-routes.webp" alt="Two mural routes. Route 1: Thums Up endorsers mural. Route 2: iconic Thums Up ads mural." /></div></figure>
+      <div class="slide-head">
+        <p class="label" data-reveal>Social pre-buzz · the walls</p>
+        <h2 data-reveal>Two mural routes.</h2>
+        <ol class="routes" data-reveal><li><b>Route 1</b>Thums Up endorsers mural</li><li><b>Route 2</b>Iconic Thums Up ads mural</li></ol>
+      </div>
+    </section>
+
+    <!-- 3 · WORK BY DAKU (deck 13) -->
+    <section id="daku" class="slide daku split wide-right" data-label="Work by Daku" data-chapter="Social pre-buzz">
+      <div class="slide-head">
+        <p class="label" data-reveal>Social pre-buzz · the artists</p>
+        <h2 data-reveal>Work by Daku.</h2>
+        <p class="note" data-reveal>@daku156</p>
+      </div>
+      <div class="reels">
+        <figure data-reveal><video src="/video/daku-bottles.mp4" poster="/video/daku-bottles.webp" muted loop playsinline preload="none"></video></figure>
+        <figure data-reveal><video src="/video/daku-present.mp4" poster="/video/daku-present.webp" muted loop playsinline preload="none"></video></figure>
+      </div>
+    </section>
+
+    <!-- 4 · WORK BY MOOZ (not in the deck: two of his reels, from the user) -->
+    <section id="mooz" class="slide daku split wide-right" data-label="Work by Mooz" data-chapter="Social pre-buzz">
+      <div class="slide-head">
+        <p class="label" data-reveal>Social pre-buzz · the artists</p>
+        <h2 data-reveal>Work by Mooz.</h2>
+        <p class="note" data-reveal>@mooz.one</p>
+      </div>
+      <div class="reels">
+        <figure data-reveal><video src="/video/mooz-truck.mp4" poster="/video/mooz-truck.webp" muted loop playsinline preload="none"></video></figure>
+        <figure data-reveal><video src="/video/mooz-messi.mp4" poster="/video/mooz-messi.webp" muted loop playsinline preload="none"></video></figure>
+      </div>
+    </section>
+
+    <!-- 5 · MURAL LOCATIONS (deck 14) -->
+    <section id="mural-spots" class="slide mural-spots" data-label="Mural locations" data-chapter="Social pre-buzz">
+      <div class="slide-head">
+        <p class="label" data-reveal>Social pre-buzz · the walls</p>
+        <h2 data-reveal>Location for murals.</h2>
+      </div>
+      <ol class="steps spots">
+        <li class="step zoomable" style="--ar:0.588" data-reveal><div class="frame"><img src="/img/mural-sion.webp" alt="A painted tower block on Sion East Highway: cricketers' faces in blue, signed Mooze" /></div><h3>Sion East Highway</h3></li>
+        <li class="step zoomable" style="--ar:1" data-reveal><div class="frame"><img src="/img/mural-sassoon.webp" alt="Black and white mural of fisherwomen across the gabled front of a Sassoon Dock building" /></div><h3>Sassoon Dock</h3></li>
+        <li class="step" style="--ar:0.5625" data-reveal><div class="frame"><video src="/video/mural-chapel-road.mp4" poster="/video/mural-chapel-road.webp" muted loop playsinline preload="none"></video></div><h3>Chapel Road, Bandra</h3></li>
+      </ol>
+    </section>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

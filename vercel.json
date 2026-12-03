@@ -8,6 +8,10 @@
     {
       "source": "/login",
       "destination": "/login.html"
+    },
+    {
+      "source": "/logout",
+      "destination": "/api/logout"
     }
   ],
   "headers": [

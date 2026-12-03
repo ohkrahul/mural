@@ -1,5 +1,6 @@
 import { slide, scrollMode } from '../deck.js';
 import { hoverZoom } from '../zoom.js';
+import * as open from './open.js';
 
 // Every slide's build: its videos play while it's on, its creatives enlarge on hover.
 
@@ -20,9 +21,10 @@ function zoom(el) {
 }
 
 export function init() {
+  open.init();
   for (const el of document.querySelectorAll('main > .slide')) {
     slide(el.id, (tl, el) => {
-      const leaves = [videos(tl, el), scrollMode ? null : zoom(el)];
+      const leaves = [videos(tl, el), scrollMode ? null : zoom(el), el.id === 'open' ? open.build(tl, el) : null];
       return () => leaves.forEach((f) => f?.());
     });
   }

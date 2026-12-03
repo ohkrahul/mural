@@ -4,6 +4,10 @@
     {
       "source": "/(storm|red|steel)",
       "destination": "/index.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/login.html"
     }
   ],
   "headers": [
